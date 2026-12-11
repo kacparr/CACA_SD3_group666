@@ -5,3 +5,6 @@ log.html
 report.html
 output.xml
 .env
+*.tfvars
+*.tfstate
+k8s/secrets.yaml
