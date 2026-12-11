@@ -34,8 +34,8 @@ jobs:
         with:
           context: .
           push: true
-          tags: ghcr.io/${{ steps.string_var.outputs.lowercase }}:arm64
-          platforms: linux/arm64
+          tags: ghcr.io/${{ steps.string_var.outputs.lowercase }}:latest
+          platforms: linux/amd64,linux/arm64
 
       - name: Trigger Render Deploy Hook
         run: |
