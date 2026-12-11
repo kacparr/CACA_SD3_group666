@@ -1,23 +1,23 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: caca_sd3_group666
+  name: caca-sd3-group666
   labels:
-    app: caca_sd3_group666
+    app: caca-sd3-group666
 spec:
   replicas: 3
   strategy:
     type: RollingUpdate
   selector:
     matchLabels:
-      app: caca_sd3_group666
+      app: caca-sd3-group666
   template:
     metadata:
       labels:
-        app: caca_sd3_group666
+        app: caca-sd3-group666
     spec:
       containers:
-      - name: caca_sd3_group666
+      - name: caca-sd3-group666
         image: ghcr.io/kacparr/caca_sd3_group666:latest
         ports:
         - containerPort: 5000
@@ -33,11 +33,11 @@ spec:
 apiVersion: v1
 kind: Service
 metadata:
-  name: caca_sd3_group666-service
+  name: caca-sd3-group666-service
 spec:
   type: LoadBalancer
   selector:
-    app: caca_sd3_group666
+    app: caca-sd3-group666
   ports:
     - protocol: TCP
       port: 5000

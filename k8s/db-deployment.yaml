@@ -56,7 +56,7 @@ kind: Service
 metadata:
   name: app-db-service
 spec:
-  clusterIP: None
+  type: ClusterIP
   selector:
     app: app-db
   ports:
