@@ -40,7 +40,7 @@ spec:
                   key: POSTGRES_DB
           volumeMounts:
             - name: app-db-pvc
-              mountPath: /var/lib/postgresql/data
+              mountPath: /var/lib/postgresql
   volumeClaimTemplates:
     - metadata:
         name: app-db-pvc
